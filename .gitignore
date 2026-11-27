@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.py[cod]
+
+# Downloaded NHIS data and generated model artifacts/predictions.
+data/
+outputs/
